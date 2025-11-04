@@ -6,3 +6,6 @@
 
 ### Anthony Wu, BS
 [Anthony's Github](https://github.com/anthonytkwu)
+
+### Gabriel Macatula
+[Gabe's Github](https://github.com/gmacatula)
