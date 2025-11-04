@@ -1,7 +1,7 @@
 # UCLA-Au-Lab
 
-## Principle Investigator
 ### Adrian C. Au, MD, PhD
+- Principle Investigator
 [UCLA Health Provider Profile](https://www.uclahealth.org/providers/adrian-au)
 
 ### Anthony Wu, BS
